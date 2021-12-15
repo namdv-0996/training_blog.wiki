@@ -44,3 +44,11 @@ Examples:
 - Fix bugs: `fix(login): can not dispatch token`
 - Documentation: `docs: Add API doc for login`
 - Refactor: `refactor: Re-structure app basic`
+
+### For create Pull request
+- Fork project
+- `git remote add origin ${forked repo: git@github.com:oNguyenVanHuy/training_blog.git}`
+- `git remote add sun ${sun repo: git@github.com:oDoVanNam/training_blog.git}`
+- New branch checkout from `develop` (run `git pull sun develop` first)
+- Push new branch to `origin`: `git push origin new_branch`
+- Create PR compare origin/new_branch -> sun/develop
